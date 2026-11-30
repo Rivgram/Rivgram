@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:id="@+id/chatRoot" android:orientation="vertical" android:background="?attr/c_chat_bg">
+    <FrameLayout android:id="@+id/topBox" android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="?attr/c_primary"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <FrameLayout android:layout_width="40dp" android:layout_height="40dp">
+                <TextView android:id="@+id/headAvatar" android:layout_width="match_parent"
+                    android:layout_height="match_parent" android:gravity="center" android:textColor="#FFFFFF"
+                    android:textSize="16sp"/>
+                <ImageView android:id="@+id/headAvatarIcon" android:layout_width="22dp"
+                    android:layout_height="22dp" android:layout_gravity="center" android:visibility="gone"
+                    android:importantForAccessibility="no"/>
+                <View android:id="@+id/headDot" android:layout_width="12dp" android:layout_height="12dp"
+                    android:layout_gravity="bottom|end" android:background="@drawable/online_dot"
+                    android:visibility="gone"/>
+            </FrameLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="12dp" android:orientation="vertical">
+                <TextView android:id="@+id/headTitle" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:singleLine="true" android:ellipsize="end"
+                    android:maxWidth="200dp" android:textColor="#FFFFFF" android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium"/>
+                <TextView android:id="@+id/headSub" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:singleLine="true"
+                    android:textColor="#CCFFFFFF" android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <LinearLayout android:id="@+id/selBar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" android:background="?attr/c_primary"
+        android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone">
+        <ImageButton android:id="@+id/selClose" android:layout_width="48dp" android:layout_height="match_parent"
+            android:background="@null" android:src="@drawable/ic_close" android:tint="#FFFFFF"
+            android:contentDescription="Close"/>
+        <TextView android:id="@+id/selCount" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#FFFFFF" android:textSize="18sp"
+            android:fontFamily="sans-serif-medium"/>
+        <ImageButton android:id="@+id/selCopy" android:layout_width="48dp" android:layout_height="match_parent"
+            android:background="@null" android:src="@drawable/ic_copy" android:tint="#FFFFFF"
+            android:contentDescription="Copy"/>
+        <ImageButton android:id="@+id/selPin" android:layout_width="48dp" android:layout_height="match_parent"
+            android:background="@null" android:src="@drawable/ic_pin" android:tint="#FFFFFF"
+            android:contentDescription="Pin"/>
+        <ImageButton android:id="@+id/selEdit" android:layout_width="48dp" android:layout_height="match_parent"
+            android:background="@null" android:src="@drawable/ic_edit" android:tint="#FFFFFF"
+            android:contentDescription="Edit"/>
+        <ImageButton android:id="@+id/selForward" android:layout_width="48dp" android:layout_height="match_parent"
+            android:background="@null" android:src="@drawable/ic_forward" android:tint="#FFFFFF"
+            android:contentDescription="Forward"/>
+        <ImageButton android:id="@+id/selDelete" android:layout_width="48dp" android:layout_height="match_parent"
+            android:background="@null" android:src="@drawable/ic_delete" android:tint="#FFFFFF"
+            android:contentDescription="Delete"/>
+    </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:id="@+id/pinBar" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:gravity="center_vertical" android:background="?attr/c_bg"
+        android:paddingStart="16dp" android:paddingEnd="4dp" android:visibility="gone">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical" android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+            <TextView android:id="@+id/pinTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Pinned message" android:textColor="?attr/c_accent" android:textSize="13sp"
+                android:textStyle="bold"/>
+            <TextView android:id="@+id/pinText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:singleLine="true"
+                android:textColor="?attr/c_text" android:textSize="14sp"/>
+        </LinearLayout>
+        <ImageButton android:id="@+id/pinClose" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@null" android:src="@drawable/ic_close" android:contentDescription="Unpin"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/messages"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:paddingTop="8dp" android:paddingBottom="8dp" android:clipToPadding="false"/>
+    <TextView android:id="@+id/bar" android:layout_width="match_parent" android:layout_height="52dp"
+        android:gravity="center" android:background="?attr/c_bg" android:textColor="?attr/c_accent"
+        android:textSize="14sp" android:textStyle="bold" android:visibility="gone"/>
+    <LinearLayout android:id="@+id/composer" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:background="?attr/c_bg">
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="?attr/c_divider"/>
+        <LinearLayout android:id="@+id/editBar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:gravity="center_vertical"
+            android:orientation="horizontal" android:paddingStart="14dp" android:paddingEnd="4dp"
+            android:visibility="gone">
+            <ImageView android:id="@+id/editIcon" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_edit"
+                android:tint="?attr/c_accent" android:importantForAccessibility="no"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical"
+                android:paddingTop="6dp" android:paddingBottom="6dp">
+                <TextView android:id="@+id/editTitle" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="?attr/c_accent" android:textSize="13sp"
+                    android:textStyle="bold"/>
+                <TextView android:id="@+id/editPreview" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:singleLine="true" android:ellipsize="end"
+                    android:textColor="?attr/c_text2" android:textSize="14sp"/>
+            </LinearLayout>
+            <ImageButton android:id="@+id/editClose" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="@null" android:src="@drawable/ic_close" android:contentDescription="Cancel"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="bottom" android:orientation="horizontal" android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+            <ImageButton android:id="@+id/emoji" android:layout_width="44dp" android:layout_height="48dp"
+                android:background="@null" android:src="@drawable/ic_emoji" android:contentDescription="Emoji"/>
+            <EditText android:id="@+id/input" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:background="@null" android:hint="Message"
+                android:maxLines="5" android:minHeight="48dp" android:paddingStart="4dp"
+                android:paddingEnd="4dp" android:textColor="?attr/c_text" android:textColorHint="?attr/c_text2"
+                android:textSize="17sp" android:inputType="textMultiLine|textCapSentences"/>
+            <ImageButton android:id="@+id/attach" android:layout_width="44dp" android:layout_height="48dp"
+                android:background="@null" android:src="@drawable/ic_attach" android:contentDescription="Attach"/>
+            <ImageButton android:id="@+id/send" android:layout_width="48dp" android:layout_height="48dp"
+                android:background="@null" android:tint="?attr/c_accent"
+                android:src="@drawable/ic_mic" android:contentDescription="Send"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/emojiPanel" android:layout_width="match_parent"
+            android:layout_height="320dp" android:orientation="vertical" android:visibility="gone"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawer" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical">
+            <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+                android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+                android:background="?attr/c_primary"
+                android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+            <LinearLayout android:id="@+id/archiveRow" android:layout_width="match_parent"
+                android:layout_height="72dp" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="14dp" android:paddingEnd="14dp" android:visibility="gone"
+                android:background="?attr/c_pinned_bg">
+                <FrameLayout android:layout_width="54dp" android:layout_height="54dp"
+                    android:background="@drawable/archive_circle">
+                    <ImageView android:layout_width="26dp" android:layout_height="26dp"
+                        android:layout_gravity="center" android:src="@drawable/ic_archive"
+                        android:importantForAccessibility="no"/>
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+                    <TextView android:id="@+id/archiveTitle" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Archived Chats"
+                        android:textColor="?attr/c_text2" android:textSize="16sp"
+                        android:fontFamily="sans-serif-medium"/>
+                    <TextView android:id="@+id/archiveSub" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="3dp"
+                        android:singleLine="true" android:ellipsize="end" android:textColor="?attr/c_text2"
+                        android:textSize="15sp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:id="@+id/emptyHint" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:gravity="center" android:padding="32dp"
+                android:textColor="?attr/c_text2" android:textSize="15sp" android:visibility="gone"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/chatList"
+                android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </LinearLayout>
+        <View android:id="@+id/fabScrim" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="#66000000" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/fabMenu" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="bottom|end"
+            android:layout_marginEnd="16dp" android:layout_marginBottom="84dp" android:gravity="end"
+            android:orientation="vertical" android:visibility="gone">
+            <LinearLayout android:id="@+id/fabMessage" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+                android:gravity="center_vertical" android:orientation="horizontal"
+                android:clickable="true" android:focusable="true">
+                <TextView android:id="@+id/fabMessageLabel" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginEnd="12dp"
+                    android:background="@drawable/pill_bg" android:elevation="3dp"
+                    android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="8dp"
+                    android:paddingBottom="8dp" android:textColor="?attr/c_text" android:textSize="14sp"/>
+                <ImageView android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="@drawable/fab_white" android:elevation="4dp" android:padding="12dp"
+                    android:src="@drawable/ic_message" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/fabChannel" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+                android:gravity="center_vertical" android:orientation="horizontal"
+                android:clickable="true" android:focusable="true">
+                <TextView android:id="@+id/fabChannelLabel" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginEnd="12dp"
+                    android:background="@drawable/pill_bg" android:elevation="3dp"
+                    android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="8dp"
+                    android:paddingBottom="8dp" android:textColor="?attr/c_text" android:textSize="14sp"/>
+                <ImageView android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="@drawable/fab_white" android:elevation="4dp" android:padding="12dp"
+                    android:src="@drawable/ic_o_channel" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/fabGroup" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:gravity="center_vertical"
+                android:orientation="horizontal" android:clickable="true" android:focusable="true">
+                <TextView android:id="@+id/fabGroupLabel" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginEnd="12dp"
+                    android:background="@drawable/pill_bg" android:elevation="3dp"
+                    android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="8dp"
+                    android:paddingBottom="8dp" android:textColor="?attr/c_text" android:textSize="14sp"/>
+                <ImageView android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="@drawable/fab_white" android:elevation="4dp" android:padding="12dp"
+                    android:src="@drawable/ic_o_group" android:importantForAccessibility="no"/>
+            </LinearLayout>
+        </LinearLayout>
+        <ImageButton android:id="@+id/fab" android:layout_width="56dp" android:layout_height="56dp"
+            android:layout_gravity="bottom|end" android:layout_margin="16dp" android:elevation="6dp"
+            android:background="@drawable/fab_bg" android:src="@drawable/ic_edit"
+            android:tint="#FFFFFF" android:contentDescription="New group"/>
+    </FrameLayout>
+
+    <LinearLayout android:layout_width="280dp" android:layout_height="match_parent"
+        android:layout_gravity="start" android:orientation="vertical" android:background="?attr/c_bg"
+        android:clickable="true" android:focusable="true">
+        <LinearLayout android:id="@+id/hdrBox" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:background="?attr/c_primary" android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="28dp" android:paddingBottom="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <FrameLayout android:id="@+id/hdrAvatarBox" android:layout_width="64dp"
+                    android:layout_height="64dp"/>
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                <ImageButton android:id="@+id/hdrMoon" android:layout_width="40dp" android:layout_height="40dp"
+                    android:background="@null" android:src="@drawable/ic_moon_white"
+                    android:contentDescription="Night mode"/>
+            </LinearLayout>
+            <TextView android:id="@+id/hdrName" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/hdrPhone" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="2dp"
+                android:textColor="#CCFFFFFF" android:textSize="13sp"/>
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/menuList"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:paddingTop="8dp"/>
+    </LinearLayout>
+</androidx.drawerlayout.widget.DrawerLayout>

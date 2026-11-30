@@ -1,0 +1,16 @@
+<resources>
+    <color name="primary">#517DA2</color>
+    <color name="primary_dark">#3E6489</color>
+    <color name="bg">#FFFFFF</color>
+    <color name="text">#222222</color>
+    <color name="text2">#8A8A8A</color>
+    <color name="chat_bg">#DFE7EE</color>
+    <color name="bubble_in">#FFFFFF</color>
+    <color name="bubble_out">#E1FFC7</color>
+    <color name="input_bg">#F0F2F5</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="accent">#2481CC</color>
+    <color name="screen_bg">#F0F0F0</color>
+    <color name="danger">#E53935</color>
+    <color name="pinned_bg">#F5F5F5</color>
+</resources>

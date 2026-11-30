@@ -1,0 +1,4 @@
+<resources>
+    <item name="emoji_applied" type="id"/>
+    <item name="emoji_listener" type="id"/>
+</resources>

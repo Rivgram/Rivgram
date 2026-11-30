@@ -1,0 +1,742 @@
+<resources>
+    <style name="T0A0" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#517DA2</item>
+        <item name="c_primary_dark">#3E6489</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#E1FFC7</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#2481CC</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#517DA2</item>
+        <item name="colorPrimaryDark">#3E6489</item>
+        <item name="colorAccent">#2481CC</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#3E6489</item>
+    </style>
+    <style name="T0A1" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#2291A8</item>
+        <item name="c_primary_dark">#1C778A</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#D8EFF3</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#27A5BF</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#2291A8</item>
+        <item name="colorPrimaryDark">#1C778A</item>
+        <item name="colorAccent">#27A5BF</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#1C778A</item>
+    </style>
+    <style name="T0A2" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#338E33</item>
+        <item name="c_primary_dark">#2A742A</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#DCEEDC</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#3AA13A</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#338E33</item>
+        <item name="colorPrimaryDark">#2A742A</item>
+        <item name="colorAccent">#3AA13A</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#2A742A</item>
+    </style>
+    <style name="T0A3" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#BC5488</item>
+        <item name="c_primary_dark">#9A4570</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#F8E2ED</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#D6609B</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#BC5488</item>
+        <item name="colorPrimaryDark">#9A4570</item>
+        <item name="colorAccent">#D6609B</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#9A4570</item>
+    </style>
+    <style name="T0A4" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#BC7428</item>
+        <item name="c_primary_dark">#9A5F21</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#F8E9D9</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#D6842E</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#BC7428</item>
+        <item name="colorPrimaryDark">#9A5F21</item>
+        <item name="colorAccent">#D6842E</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#9A5F21</item>
+    </style>
+    <style name="T0A5" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#7157B1</item>
+        <item name="c_primary_dark">#5C4791</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#E8E3F5</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#8063C9</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#7157B1</item>
+        <item name="colorPrimaryDark">#5C4791</item>
+        <item name="colorAccent">#8063C9</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#5C4791</item>
+    </style>
+    <style name="T0A6" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#BF3D36</item>
+        <item name="c_primary_dark">#9C322C</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#222222</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#DFE7EE</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#F8DEDC</item>
+        <item name="c_input_bg">#F0F2F5</item>
+        <item name="c_divider">#E0E0E0</item>
+        <item name="c_accent">#D9453D</item>
+        <item name="c_screen_bg">#F0F0F0</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F5F5F5</item>
+        <item name="colorPrimary">#BF3D36</item>
+        <item name="colorPrimaryDark">#9C322C</item>
+        <item name="colorAccent">#D9453D</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#9C322C</item>
+    </style>
+    <style name="T1A0" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#3D7DBA</item>
+        <item name="c_primary_dark">#2F6699</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#D2E8FB</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#2C7BD0</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#3D7DBA</item>
+        <item name="colorPrimaryDark">#2F6699</item>
+        <item name="colorAccent">#2C7BD0</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#2F6699</item>
+    </style>
+    <style name="T1A1" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#2291A8</item>
+        <item name="c_primary_dark">#1C778A</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#D8EFF3</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#27A5BF</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#2291A8</item>
+        <item name="colorPrimaryDark">#1C778A</item>
+        <item name="colorAccent">#27A5BF</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#1C778A</item>
+    </style>
+    <style name="T1A2" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#338E33</item>
+        <item name="c_primary_dark">#2A742A</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#DCEEDC</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#3AA13A</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#338E33</item>
+        <item name="colorPrimaryDark">#2A742A</item>
+        <item name="colorAccent">#3AA13A</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#2A742A</item>
+    </style>
+    <style name="T1A3" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#BC5488</item>
+        <item name="c_primary_dark">#9A4570</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#F8E2ED</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#D6609B</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#BC5488</item>
+        <item name="colorPrimaryDark">#9A4570</item>
+        <item name="colorAccent">#D6609B</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#9A4570</item>
+    </style>
+    <style name="T1A4" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#BC7428</item>
+        <item name="c_primary_dark">#9A5F21</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#F8E9D9</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#D6842E</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#BC7428</item>
+        <item name="colorPrimaryDark">#9A5F21</item>
+        <item name="colorAccent">#D6842E</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#9A5F21</item>
+    </style>
+    <style name="T1A5" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#7157B1</item>
+        <item name="c_primary_dark">#5C4791</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#E8E3F5</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#8063C9</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#7157B1</item>
+        <item name="colorPrimaryDark">#5C4791</item>
+        <item name="colorAccent">#8063C9</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#5C4791</item>
+    </style>
+    <style name="T1A6" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="c_primary">#BF3D36</item>
+        <item name="c_primary_dark">#9C322C</item>
+        <item name="c_bg">#FFFFFF</item>
+        <item name="c_text">#1C2733</item>
+        <item name="c_text2">#7B8794</item>
+        <item name="c_chat_bg">#E3ECF5</item>
+        <item name="c_bubble_in">#FFFFFF</item>
+        <item name="c_bubble_out">#F8DEDC</item>
+        <item name="c_input_bg">#EDF2F7</item>
+        <item name="c_divider">#E3EAF1</item>
+        <item name="c_accent">#D9453D</item>
+        <item name="c_screen_bg">#EEF3F8</item>
+        <item name="c_danger">#E53935</item>
+        <item name="c_pinned_bg">#F1F5F9</item>
+        <item name="colorPrimary">#BF3D36</item>
+        <item name="colorPrimaryDark">#9C322C</item>
+        <item name="colorAccent">#D9453D</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#9C322C</item>
+    </style>
+    <style name="T2A0" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#2B5278</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#6AB2F2</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#6AB2F2</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T2A1" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#206A7C</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#73C4D5</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#73C4D5</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T2A2" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#2A6733</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#7FC27F</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#7FC27F</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T2A3" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#804469</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#E498BE</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#E498BE</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T2A4" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#80572D</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#E4AF77</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#E4AF77</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T2A5" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#514582</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#AC9ADC</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#AC9ADC</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T2A6" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#212D3B</item>
+        <item name="c_primary_dark">#17212B</item>
+        <item name="c_bg">#17212B</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#7F91A4</item>
+        <item name="c_chat_bg">#0E1621</item>
+        <item name="c_bubble_in">#182533</item>
+        <item name="c_bubble_out">#823535</item>
+        <item name="c_input_bg">#242F3D</item>
+        <item name="c_divider">#0E1621</item>
+        <item name="c_accent">#E68681</item>
+        <item name="c_screen_bg">#0E1621</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#1B2733</item>
+        <item name="colorPrimary">#212D3B</item>
+        <item name="colorPrimaryDark">#17212B</item>
+        <item name="colorAccent">#E68681</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#17212B</item>
+    </style>
+    <style name="T3A0" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#4E5F9E</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#8FA9FF</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#8FA9FF</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T3A1" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#286E7F</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#73C4D5</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#73C4D5</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T3A2" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#336C36</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#7FC27F</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#7FC27F</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T3A3" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#89486B</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#E498BE</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#E498BE</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T3A4" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#895C2F</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#E4AF77</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#E4AF77</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T3A5" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#594A84</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#AC9ADC</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#AC9ADC</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T3A6" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#3A3B40</item>
+        <item name="c_primary_dark">#2B2C30</item>
+        <item name="c_bg">#2A2B30</item>
+        <item name="c_text">#F2F2F2</item>
+        <item name="c_text2">#9B9CA3</item>
+        <item name="c_chat_bg">#1F2024</item>
+        <item name="c_bubble_in">#35363C</item>
+        <item name="c_bubble_out">#8A3937</item>
+        <item name="c_input_bg">#35363C</item>
+        <item name="c_divider">#1F2024</item>
+        <item name="c_accent">#E68681</item>
+        <item name="c_screen_bg">#1F2024</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#303136</item>
+        <item name="colorPrimary">#3A3B40</item>
+        <item name="colorPrimaryDark">#2B2C30</item>
+        <item name="colorAccent">#E68681</item>
+        <item name="android:windowBackground">#2A2B30</item>
+        <item name="android:statusBarColor">#2B2C30</item>
+    </style>
+    <style name="T4A0" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#1F4E79</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#4AA3F0</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#4AA3F0</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="T4A1" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#155B69</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#73C4D5</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#73C4D5</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="T4A2" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#205920</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#7FC27F</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#7FC27F</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="T4A3" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#763555</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#E498BE</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#E498BE</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="T4A4" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#764919</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#E4AF77</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#E4AF77</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="T4A5" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#46366F</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#AC9ADC</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#AC9ADC</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="T4A6" parent="Theme.AppCompat.NoActionBar">
+        <item name="c_primary">#000000</item>
+        <item name="c_primary_dark">#000000</item>
+        <item name="c_bg">#000000</item>
+        <item name="c_text">#FFFFFF</item>
+        <item name="c_text2">#8A8A8A</item>
+        <item name="c_chat_bg">#000000</item>
+        <item name="c_bubble_in">#1C1C1E</item>
+        <item name="c_bubble_out">#772622</item>
+        <item name="c_input_bg">#1C1C1E</item>
+        <item name="c_divider">#1C1C1E</item>
+        <item name="c_accent">#E68681</item>
+        <item name="c_screen_bg">#000000</item>
+        <item name="c_danger">#FF6B6B</item>
+        <item name="c_pinned_bg">#0D0D0D</item>
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#E68681</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+    <style name="SheetAnim" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+    <style name="AppTheme" parent="T0A0"/>
+</resources>

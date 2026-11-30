@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_info" android:title="Info" app:showAsAction="never"/>
+    <item android:id="@+id/action_mute" android:title="Mute / Unmute" app:showAsAction="never"/>
+    <item android:id="@+id/action_clear" android:title="Clear history" app:showAsAction="never"/>
+</menu>
